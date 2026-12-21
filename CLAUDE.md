@@ -80,3 +80,4 @@ Versiones de referencia: Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 
 - Parte 2 · Sección 4 — Regresión lineal simple
 - Parte 2 · Sección 5 — Regresión lineal múltiple
 - Parte 2 · Sección 6 — Regresión polinómica
+- Parte 2 · Sección 7 — SVR

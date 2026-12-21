@@ -17,6 +17,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 2 · Regresión | 4 · Regresión lineal simple | [04_regresion_lineal_simple](parte-02-regresion/04_regresion_lineal_simple.ipynb) | [soluciones](parte-02-regresion/soluciones/04_regresion_lineal_simple_soluciones.ipynb) |
 | 2 · Regresión | 5 · Regresión lineal múltiple | [05_regresion_lineal_multiple](parte-02-regresion/05_regresion_lineal_multiple.ipynb) | [soluciones](parte-02-regresion/soluciones/05_regresion_lineal_multiple_soluciones.ipynb) |
 | 2 · Regresión | 6 · Regresión polinómica | [06_regresion_polinomica](parte-02-regresion/06_regresion_polinomica.ipynb) | [soluciones](parte-02-regresion/soluciones/06_regresion_polinomica_soluciones.ipynb) |
+| 2 · Regresión | 7 · SVR | [07_svr](parte-02-regresion/07_svr.ipynb) | [soluciones](parte-02-regresion/soluciones/07_svr_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -51,6 +52,7 @@ cuadernos/
     ├── 04_regresion_lineal_simple.ipynb
     ├── 05_regresion_lineal_multiple.ipynb
     ├── 06_regresion_polinomica.ipynb
+    ├── 07_svr.ipynb
     └── soluciones/
 ```
 
