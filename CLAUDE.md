@@ -1,0 +1,81 @@
+# Guía para trabajar en este repositorio
+
+Fork de `joanby/machinelearning-az`, el repositorio del curso de Udemy **Machine Learning de A a la Z: R y Python para Data Science**. El objetivo es crear, sección por sección, **cuadernos Jupyter modernos en español** que acompañen al curso. De momento solo **Python** (nada de R).
+
+## Ramas
+
+| Rama | Qué es | ¿Se toca? |
+|---|---|---|
+| `master` | Código tal como se grabó el curso (2019) | No |
+| `update-2026` | Código del curso actualizado por los autores para 2026, copiado del repo original | No |
+| `cuadernos-modernos` | `update-2026` + la carpeta `cuadernos/` | **Aquí se trabaja** |
+
+- No modificar nunca los ficheros del curso (carpetas `Part X - ...`, `CAMBIOS-2026.md`, etc.). Todo lo nuevo va dentro de `cuadernos/`.
+- El código del curso de cada sección está en `Part X - .../Section N - .../Python/`. Leerlo antes de hacer el cuaderno de esa sección, igual que `CAMBIOS-2026.md`, que explica lo que difiere del vídeo.
+- Para traer cambios del original: remoto `upstream` = `https://github.com/joanby/machinelearning-az`, rama `update-2026`.
+
+## Organización de `cuadernos/`
+
+```
+cuadernos/
+├── README.md               índice de cuadernos (actualizar la tabla con cada cuaderno nuevo)
+├── requirements.txt
+└── parte-XX-nombre/        una carpeta por parte del curso: parte-02-regresion, parte-03-clasificacion…
+    ├── datos/              copia de los CSV que usa la parte
+    ├── NN_tema.ipynb       NN = número de sección del curso: 04_regresion_lineal_simple.ipynb
+    └── soluciones/
+        └── NN_tema_soluciones.ipynb
+```
+
+Nombres de fichero y carpeta en minúsculas, sin tildes ni espacios, con guiones bajos en los cuadernos.
+
+## Estructura de cada cuaderno
+
+1. **Cabecera:** título, botón de Colab, línea `**Curso:** Machine Learning de A a la Z · Parte X — Nombre · Sección N`, lista de lo que se va a aprender y la nota *"Mira el vídeo para entender la idea y usa este cuaderno para practicar y profundizar"* con la ruta del código del curso.
+2. **Configuración:** imports, `sns.set_theme(style="whitegrid")`, `pd.set_option("display.float_format", "{:,.2f}".format)`, versiones de numpy/pandas/scikit-learn, y la función `cargar_csv` (ver abajo).
+3. **Los datos y exploración:** `head`, `info`, `describe` y gráficas antes de modelar.
+4. **Teoría** con fórmulas en LaTeX: el modelo, la función de coste, cómo se obtienen los parámetros.
+5. **Desde cero con NumPy** cuando sea razonable, comprobando con `np.allclose` que coincide con scikit-learn.
+6. **Con scikit-learn, a la manera actual:** DataFrames con nombres de columna (no `iloc[...].values`), `Pipeline` y `ColumnTransformer`, `set_config(transform_output="pandas")` cuando ayude. Usar el mismo reparto train/test que el vídeo (`test_size` y `random_state`) para poder comparar.
+7. **Evaluación:** métricas en entrenamiento y test, y validación cruzada (`KFold` con `shuffle=True, random_state=0`).
+8. **Tabla "Qué cambia respecto al vídeo"** con columnas *En el vídeo · En este cuaderno · Por qué*.
+9. **Ejercicios:** unos 5, de dificultad creciente, con al menos uno "desde cero". Soluciones en `soluciones/`, con explicación en markdown además del código.
+
+Carga de datos (cambiar `parte-02-regresion` por la carpeta de la parte; en las soluciones la ruta local es `Path("..") / "datos"`):
+
+```python
+from pathlib import Path
+
+URL_DATOS = ("https://raw.githubusercontent.com/fnavas/machinelearning-az/"
+             "cuadernos-modernos/cuadernos/parte-02-regresion/datos/")
+
+def cargar_csv(nombre):
+    ruta = Path("datos") / nombre
+    return pd.read_csv(ruta if ruta.exists() else URL_DATOS + nombre)
+```
+
+Botón de Colab:
+`[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/fnavas/machinelearning-az/blob/cuadernos-modernos/cuadernos/<ruta del cuaderno>)`
+
+## Estilo
+
+- Todo en **español** (texto, títulos de gráficas, ejes, comentarios, nombres de variables cuando sea natural). Los nombres de columna de los CSV se dejan como están.
+- Explicaciones claras y directas, pensadas para alguien que estudia matemáticas en la universidad: se puede usar álgebra lineal y cálculo, explicando cada paso.
+- Gráficas con matplotlib/seaborn, títulos y ejes con unidades. Si los ejes tienen números grandes, formatearlos en miles (`FuncFormatter(lambda v, _: f"{v / 1000:,.0f} k")`). Juntar en una figura con varios paneles lo que se quiera comparar.
+- Interpretar los resultados en markdown (qué significa un coeficiente, una métrica…), no solo mostrarlos.
+
+## Antes de subir nada
+
+1. Ejecutar cada cuaderno nuevo o modificado de principio a fin, guardando las salidas:
+   `jupyter nbconvert --to notebook --execute --inplace <cuaderno>.ipynb`
+2. Comprobar que no hay errores ni avisos y mirar las gráficas.
+3. Comprobar que **cada cifra citada en el markdown coincide con la salida** del código.
+4. Actualizar la tabla de `cuadernos/README.md` y, si hace falta, `requirements.txt`.
+5. Commit en español explicando qué se añade, y push a `cuadernos-modernos`.
+
+Versiones de referencia: Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15.
+
+## Hecho hasta ahora
+
+- Parte 2 · Sección 4 — Regresión lineal simple
+- Parte 2 · Sección 5 — Regresión lineal múltiple
