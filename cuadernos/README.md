@@ -1,0 +1,55 @@
+# Cuadernos modernos del curso
+
+Cuadernos Jupyter en español que acompañan al curso **Machine Learning de A a la Z**. No sustituyen al código del curso, que sigue en las carpetas `Part X` de esta rama sin tocar, sino que lo amplían:
+
+- **Teoría con fórmulas**, para entender qué hace cada algoritmo por dentro.
+- **Exploración de los datos** antes de modelar.
+- **Código actual de scikit-learn**: DataFrames con nombres de columna, `Pipeline`, `ColumnTransformer`, métricas y validación cruzada.
+- **Versiones desde cero con NumPy**, comprobadas contra scikit-learn.
+- **Ejercicios** al final de cada cuaderno, con sus soluciones en `soluciones/`.
+
+La regla para seguir el curso: mira el vídeo para entender la idea y usa el cuaderno para practicar y profundizar.
+
+## Contenido
+
+| Parte | Sección | Cuaderno | Soluciones |
+|---|---|---|---|
+| 2 · Regresión | 4 · Regresión lineal simple | [04_regresion_lineal_simple](parte-02-regresion/04_regresion_lineal_simple.ipynb) | [soluciones](parte-02-regresion/soluciones/04_regresion_lineal_simple_soluciones.ipynb) |
+| 2 · Regresión | 5 · Regresión lineal múltiple | [05_regresion_lineal_multiple](parte-02-regresion/05_regresion_lineal_multiple.ipynb) | [soluciones](parte-02-regresion/soluciones/05_regresion_lineal_multiple_soluciones.ipynb) |
+
+## Cómo ejecutarlos
+
+**En tu ordenador**, desde la carpeta `cuadernos/`:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate          # en Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+jupyter lab
+```
+
+Con [uv](https://docs.astral.sh/uv/) es más rápido: `uv venv && uv pip install -r requirements.txt && uv run jupyter lab`.
+
+También puedes abrirlos en VS Code con la extensión de Jupyter.
+
+**En Google Colab**, con el botón *Open in Colab* que hay al principio de cada cuaderno. Si no encuentran la carpeta `datos/`, los cuadernos descargan los CSV de GitHub automáticamente.
+
+> El enlace de Colab y la descarga de datos apuntan a la rama `cuadernos-modernos`. Si cambias el nombre de la rama o la fusionas en otra, actualiza `URL_DATOS` y los enlaces.
+
+## Versiones con las que se han probado
+
+Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15
+
+## Organización
+
+```
+cuadernos/
+├── requirements.txt
+└── parte-02-regresion/
+    ├── datos/                  copia de los CSV del curso
+    ├── 04_regresion_lineal_simple.ipynb
+    ├── 05_regresion_lineal_multiple.ipynb
+    └── soluciones/
+```
+
+Cada parte del curso tendrá su carpeta `parte-XX-nombre` con la misma estructura.
