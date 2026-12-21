@@ -19,6 +19,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 2 · Regresión | 6 · Regresión polinómica | [06_regresion_polinomica](parte-02-regresion/06_regresion_polinomica.ipynb) | [soluciones](parte-02-regresion/soluciones/06_regresion_polinomica_soluciones.ipynb) |
 | 2 · Regresión | 7 · SVR | [07_svr](parte-02-regresion/07_svr.ipynb) | [soluciones](parte-02-regresion/soluciones/07_svr_soluciones.ipynb) |
 | 2 · Regresión | 8 · Árbol de decisión | [08_arbol_de_decision](parte-02-regresion/08_arbol_de_decision.ipynb) | [soluciones](parte-02-regresion/soluciones/08_arbol_de_decision_soluciones.ipynb) |
+| 2 · Regresión | 9 · Bosque aleatorio | [09_bosque_aleatorio](parte-02-regresion/09_bosque_aleatorio.ipynb) | [soluciones](parte-02-regresion/soluciones/09_bosque_aleatorio_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -55,6 +56,7 @@ cuadernos/
     ├── 06_regresion_polinomica.ipynb
     ├── 07_svr.ipynb
     ├── 08_arbol_de_decision.ipynb
+    ├── 09_bosque_aleatorio.ipynb
     └── soluciones/
 ```
 
