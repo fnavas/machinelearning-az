@@ -32,6 +32,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 4 · Clustering | 24 · K-Means | [24_k_means](parte-04-clustering/24_k_means.ipynb) | [soluciones](parte-04-clustering/soluciones/24_k_means_soluciones.ipynb) |
 | 4 · Clustering | 25 · Clustering jerárquico | [25_clustering_jerarquico](parte-04-clustering/25_clustering_jerarquico.ipynb) | [soluciones](parte-04-clustering/soluciones/25_clustering_jerarquico_soluciones.ipynb) |
 | 5 · Reglas de asociación | 28 · Apriori | [28_apriori](parte-05-reglas-asociacion/28_apriori.ipynb) | [soluciones](parte-05-reglas-asociacion/soluciones/28_apriori_soluciones.ipynb) |
+| 5 · Reglas de asociación | 29 · Eclat | [29_eclat](parte-05-reglas-asociacion/29_eclat.ipynb) | [soluciones](parte-05-reglas-asociacion/soluciones/29_eclat_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -90,6 +91,7 @@ cuadernos/
 └── parte-05-reglas-asociacion/
     ├── datos/
     ├── 28_apriori.ipynb
+    ├── 29_eclat.ipynb
     └── soluciones/
 ```
 
