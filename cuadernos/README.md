@@ -31,6 +31,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 3 · Clasificación | 20 · Bosque aleatorio (y comparación final de la Parte 3) | [20_bosque_aleatorio_clasificacion](parte-03-clasificacion/20_bosque_aleatorio_clasificacion.ipynb) | [soluciones](parte-03-clasificacion/soluciones/20_bosque_aleatorio_clasificacion_soluciones.ipynb) |
 | 4 · Clustering | 24 · K-Means | [24_k_means](parte-04-clustering/24_k_means.ipynb) | [soluciones](parte-04-clustering/soluciones/24_k_means_soluciones.ipynb) |
 | 4 · Clustering | 25 · Clustering jerárquico | [25_clustering_jerarquico](parte-04-clustering/25_clustering_jerarquico.ipynb) | [soluciones](parte-04-clustering/soluciones/25_clustering_jerarquico_soluciones.ipynb) |
+| 5 · Reglas de asociación | 28 · Apriori | [28_apriori](parte-05-reglas-asociacion/28_apriori.ipynb) | [soluciones](parte-05-reglas-asociacion/soluciones/28_apriori_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -53,7 +54,7 @@ También puedes abrirlos en VS Code con la extensión de Jupyter.
 
 ## Versiones con las que se han probado
 
-Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15
+Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5)
 
 ## Organización
 
@@ -81,10 +82,14 @@ cuadernos/
 │   ├── 19_arbol_de_clasificacion.ipynb
 │   ├── 20_bosque_aleatorio_clasificacion.ipynb
 │   └── soluciones/
-└── parte-04-clustering/
+├── parte-04-clustering/
+│   ├── datos/
+│   ├── 24_k_means.ipynb
+│   ├── 25_clustering_jerarquico.ipynb
+│   └── soluciones/
+└── parte-05-reglas-asociacion/
     ├── datos/
-    ├── 24_k_means.ipynb
-    ├── 25_clustering_jerarquico.ipynb
+    ├── 28_apriori.ipynb
     └── soluciones/
 ```
 
