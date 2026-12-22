@@ -30,6 +30,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 3 · Clasificación | 19 · Árbol de clasificación | [19_arbol_de_clasificacion](parte-03-clasificacion/19_arbol_de_clasificacion.ipynb) | [soluciones](parte-03-clasificacion/soluciones/19_arbol_de_clasificacion_soluciones.ipynb) |
 | 3 · Clasificación | 20 · Bosque aleatorio (y comparación final de la Parte 3) | [20_bosque_aleatorio_clasificacion](parte-03-clasificacion/20_bosque_aleatorio_clasificacion.ipynb) | [soluciones](parte-03-clasificacion/soluciones/20_bosque_aleatorio_clasificacion_soluciones.ipynb) |
 | 4 · Clustering | 24 · K-Means | [24_k_means](parte-04-clustering/24_k_means.ipynb) | [soluciones](parte-04-clustering/soluciones/24_k_means_soluciones.ipynb) |
+| 4 · Clustering | 25 · Clustering jerárquico | [25_clustering_jerarquico](parte-04-clustering/25_clustering_jerarquico.ipynb) | [soluciones](parte-04-clustering/soluciones/25_clustering_jerarquico_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -83,6 +84,7 @@ cuadernos/
 └── parte-04-clustering/
     ├── datos/
     ├── 24_k_means.ipynb
+    ├── 25_clustering_jerarquico.ipynb
     └── soluciones/
 ```
 
