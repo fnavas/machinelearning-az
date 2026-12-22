@@ -98,3 +98,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 5 · Sección 28 — Apriori (usa `mlxtend`)
 - Parte 5 · Sección 29 — Eclat
 - Parte 6 · Sección 32 — UCB
+- Parte 6 · Sección 33 — Muestreo de Thompson

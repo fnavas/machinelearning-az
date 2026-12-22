@@ -34,6 +34,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 5 · Reglas de asociación | 28 · Apriori | [28_apriori](parte-05-reglas-asociacion/28_apriori.ipynb) | [soluciones](parte-05-reglas-asociacion/soluciones/28_apriori_soluciones.ipynb) |
 | 5 · Reglas de asociación | 29 · Eclat | [29_eclat](parte-05-reglas-asociacion/29_eclat.ipynb) | [soluciones](parte-05-reglas-asociacion/soluciones/29_eclat_soluciones.ipynb) |
 | 6 · Aprendizaje por refuerzo | 32 · UCB | [32_ucb](parte-06-aprendizaje-refuerzo/32_ucb.ipynb) | [soluciones](parte-06-aprendizaje-refuerzo/soluciones/32_ucb_soluciones.ipynb) |
+| 6 · Aprendizaje por refuerzo | 33 · Muestreo de Thompson | [33_muestreo_thompson](parte-06-aprendizaje-refuerzo/33_muestreo_thompson.ipynb) | [soluciones](parte-06-aprendizaje-refuerzo/soluciones/33_muestreo_thompson_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -97,6 +98,7 @@ cuadernos/
 └── parte-06-aprendizaje-refuerzo/
     ├── datos/
     ├── 32_ucb.ipynb
+    ├── 33_muestreo_thompson.ipynb
     └── soluciones/
 ```
 
