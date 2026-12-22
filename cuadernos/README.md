@@ -27,6 +27,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 3 · Clasificación | 16 · SVM | [16_svm](parte-03-clasificacion/16_svm.ipynb) | [soluciones](parte-03-clasificacion/soluciones/16_svm_soluciones.ipynb) |
 | 3 · Clasificación | 17 · SVM con núcleo | [17_kernel_svm](parte-03-clasificacion/17_kernel_svm.ipynb) | [soluciones](parte-03-clasificacion/soluciones/17_kernel_svm_soluciones.ipynb) |
 | 3 · Clasificación | 18 · Naive Bayes | [18_naive_bayes](parte-03-clasificacion/18_naive_bayes.ipynb) | [soluciones](parte-03-clasificacion/soluciones/18_naive_bayes_soluciones.ipynb) |
+| 3 · Clasificación | 19 · Árbol de clasificación | [19_arbol_de_clasificacion](parte-03-clasificacion/19_arbol_de_clasificacion.ipynb) | [soluciones](parte-03-clasificacion/soluciones/19_arbol_de_clasificacion_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -74,6 +75,7 @@ cuadernos/
     ├── 16_svm.ipynb
     ├── 17_kernel_svm.ipynb
     ├── 18_naive_bayes.ipynb
+    ├── 19_arbol_de_clasificacion.ipynb
     └── soluciones/
 ```
 

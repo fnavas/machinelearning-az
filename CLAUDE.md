@@ -91,3 +91,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 3 · Sección 16 — SVM
 - Parte 3 · Sección 17 — SVM con núcleo
 - Parte 3 · Sección 18 — Naive Bayes
+- Parte 3 · Sección 19 — Árbol de clasificación
