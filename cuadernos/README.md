@@ -23,6 +23,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 2 · Regresión | 8 · Árbol de decisión | [08_arbol_de_decision](parte-02-regresion/08_arbol_de_decision.ipynb) | [soluciones](parte-02-regresion/soluciones/08_arbol_de_decision_soluciones.ipynb) |
 | 2 · Regresión | 9 · Bosque aleatorio | [09_bosque_aleatorio](parte-02-regresion/09_bosque_aleatorio.ipynb) | [soluciones](parte-02-regresion/soluciones/09_bosque_aleatorio_soluciones.ipynb) |
 | 3 · Clasificación | 14 · Regresión logística | [14_regresion_logistica](parte-03-clasificacion/14_regresion_logistica.ipynb) | [soluciones](parte-03-clasificacion/soluciones/14_regresion_logistica_soluciones.ipynb) |
+| 3 · Clasificación | 15 · K-NN | [15_k_vecinos](parte-03-clasificacion/15_k_vecinos.ipynb) | [soluciones](parte-03-clasificacion/soluciones/15_k_vecinos_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -66,6 +67,7 @@ cuadernos/
 └── parte-03-clasificacion/
     ├── datos/
     ├── 14_regresion_logistica.ipynb
+    ├── 15_k_vecinos.ipynb
     └── soluciones/
 ```
 

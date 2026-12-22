@@ -87,3 +87,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 2 · Sección 8 — Árbol de decisión
 - Parte 2 · Sección 9 — Bosque aleatorio (incluye la comparación final de los modelos de la Parte 2)
 - Parte 3 · Sección 14 — Regresión logística
+- Parte 3 · Sección 15 — K-NN
