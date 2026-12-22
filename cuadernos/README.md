@@ -7,8 +7,21 @@ Cuadernos Jupyter en español que acompañan al curso **Machine Learning de A a 
 - **Código actual de scikit-learn**: DataFrames con nombres de columna, `Pipeline`, `ColumnTransformer`, métricas y validación cruzada.
 - **Versiones desde cero con NumPy**, comprobadas contra scikit-learn.
 - **Ejercicios** al final de cada cuaderno, con sus soluciones en `soluciones/`.
+- **«Explicado para torpes»** al principio: la idea sin fórmulas, con una comparación de la vida diaria y números pequeños.
+- **Confusiones típicas y autoevaluación** antes de los ejercicios: cinco preguntas con la respuesta escondida y el porqué.
 
 La regla para seguir el curso: mira el vídeo para entender la idea y usa el cuaderno para practicar y profundizar.
+
+## Por dónde empezar
+
+| Si quieres... | Abre |
+|---|---|
+| Entender una sección | Su cuaderno, por el apartado «Explicado para torpes» |
+| Saber qué modelo usar | [¿Qué modelo uso?](guia/que_modelo_uso.md) |
+| Repasar un algoritmo en un minuto | [Chuletas](guia/chuletas.md) |
+| Recordar qué significaba una palabra | [Glosario](guia/glosario.md) |
+| Mover los mandos y ver qué pasa | [Laboratorio interactivo](guia/laboratorio_interactivo.ipynb) (en Colab o en tu ordenador) |
+| Practicar sin el vídeo delante | [Proyecto 1: ¿cuánto vale este piso?](proyectos/01_precio_pisos.ipynb) y su [solución](proyectos/soluciones/01_precio_pisos_solucion.ipynb) |
 
 ## Contenido
 
@@ -66,13 +79,24 @@ También puedes abrirlos en VS Code con la extensión de Jupyter.
 
 ## Versiones con las que se han probado
 
-Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5) · nltk 3.10 (Parte 7) · tensorflow 2.22 y keras 3.16 (Parte 8) · xgboost 3.5 (Parte 10)
+Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5) · nltk 3.10 (Parte 7) · tensorflow 2.22 y keras 3.16 (Parte 8) · xgboost 3.5 (Parte 10) · ipywidgets 8.1 (laboratorio)
+
+En diciembre de 2026 se volvieron a ejecutar todos los cuadernos principales con pandas 3.1 y scikit-learn 1.10, con los mismos resultados.
 
 ## Organización
 
 ```
 cuadernos/
 ├── requirements.txt
+├── guia/
+│   ├── que_modelo_uso.md
+│   ├── chuletas.md
+│   ├── glosario.md
+│   └── laboratorio_interactivo.ipynb   (necesita ipywidgets)
+├── proyectos/                  problemas de principio a fin, con pistas
+│   ├── datos/                  datos inventados y el script que los genera
+│   ├── 01_precio_pisos.ipynb
+│   └── soluciones/
 ├── parte-01-preprocesado/
 │   ├── datos/
 │   ├── 02_preprocesado_de_datos.ipynb

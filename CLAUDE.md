@@ -20,6 +20,8 @@ Fork de `joanby/machinelearning-az`, el repositorio del curso de Udemy **Machine
 cuadernos/
 ├── README.md               índice de cuadernos (actualizar la tabla con cada cuaderno nuevo)
 ├── requirements.txt
+├── guia/                   qué modelo usar, chuletas, glosario y laboratorio interactivo
+├── proyectos/              problemas de principio a fin con pistas; datos inventados y su generador
 └── parte-XX-nombre/        una carpeta por parte del curso: parte-02-regresion, parte-03-clasificacion…
     ├── datos/              copia de los CSV que usa la parte
     ├── NN_tema.ipynb       NN = número de sección del curso: 04_regresion_lineal_simple.ipynb
@@ -32,6 +34,7 @@ Nombres de fichero y carpeta en minúsculas, sin tildes ni espacios, con guiones
 ## Estructura de cada cuaderno
 
 1. **Cabecera:** título, botón de Colab, línea `**Curso:** Machine Learning de A a la Z · Parte X — Nombre · Sección N`, lista de lo que se va a aprender y la nota *"Mira el vídeo para entender la idea y usa este cuaderno para practicar y profundizar"* con la ruta del código del curso.
+   Justo después va **«Explicado para torpes»** (sin numerar): la idea sin fórmulas, con una comparación cotidiana, un ejemplo con números pequeños que se pueda seguir a mano y una frase «Para recordarlo».
 2. **Configuración:** imports, `sns.set_theme(style="whitegrid")`, `pd.set_option("display.float_format", "{:,.2f}".format)`, versiones de numpy/pandas/scikit-learn, y la función `cargar_csv` (ver abajo).
 3. **Los datos y exploración:** `head`, `info`, `describe` y gráficas antes de modelar.
 4. **Teoría** con fórmulas en LaTeX: el modelo, la función de coste, cómo se obtienen los parámetros.
@@ -39,6 +42,7 @@ Nombres de fichero y carpeta en minúsculas, sin tildes ni espacios, con guiones
 6. **Con scikit-learn, a la manera actual:** DataFrames con nombres de columna (no `iloc[...].values`), `Pipeline` y `ColumnTransformer`, `set_config(transform_output="pandas")` cuando ayude. Usar el mismo reparto train/test que el vídeo (`test_size` y `random_state`) para poder comparar.
 7. **Evaluación:** métricas en entrenamiento y test, y validación cruzada (`KFold` con `shuffle=True, random_state=0`).
 8. **Tabla "Qué cambia respecto al vídeo"** con columnas *En el vídeo · En este cuaderno · Por qué*.
+   Entre la tabla y los ejercicios van, sin numerar, **«Confusiones típicas»** (4 o 5) y **«Autoevaluación»**: 5 preguntas de tres opciones, con la respuesta en un `<details>` que explica también por qué fallan las otras.
 9. **Ejercicios:** unos 5, de dificultad creciente, con al menos uno "desde cero". Soluciones en `soluciones/`, con explicación en markdown además del código.
 
 Carga de datos (cambiar `parte-02-regresion` por la carpeta de la parte; en las soluciones la ruta local es `Path("..") / "datos"`):
@@ -108,3 +112,6 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 9 · Sección 45 — Kernel PCA
 - Parte 10 · Sección 48 — Selección de modelos (validación cruzada, búsqueda en rejilla, validación anidada)
 - Parte 10 · Sección 49 — XGBoost (usa `xgboost`; incluye el XGBoost desde cero comprobado con la librería)
+- «Explicado para torpes», confusiones típicas y autoevaluación en los 28 cuadernos principales
+- Guía (`guia/`): qué modelo uso, chuletas, glosario y laboratorio interactivo. Los controles de `ipywidgets` se guardan sin salida, porque GitHub no los muestra; las figuras fijas sí
+- Proyecto 1 (`proyectos/`) — Precio de pisos, con datos inventados y sucios
