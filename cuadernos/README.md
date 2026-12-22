@@ -42,6 +42,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 9 · Reducción de la dimensión | 44 · Análisis discriminante lineal (LDA) | [44_lda](parte-09-reduccion-dimension/44_lda.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/44_lda_soluciones.ipynb) |
 | 9 · Reducción de la dimensión | 45 · Kernel PCA | [45_kernel_pca](parte-09-reduccion-dimension/45_kernel_pca.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/45_kernel_pca_soluciones.ipynb) |
 | 10 · Selección de modelos y boosting | 48 · Selección de modelos (validación cruzada y búsqueda en rejilla) | [48_seleccion_de_modelos](parte-10-seleccion-modelos/48_seleccion_de_modelos.ipynb) | [soluciones](parte-10-seleccion-modelos/soluciones/48_seleccion_de_modelos_soluciones.ipynb) |
+| 10 · Selección de modelos y boosting | 49 · XGBoost | [49_xgboost](parte-10-seleccion-modelos/49_xgboost.ipynb) | [soluciones](parte-10-seleccion-modelos/soluciones/49_xgboost_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -64,7 +65,7 @@ También puedes abrirlos en VS Code con la extensión de Jupyter.
 
 ## Versiones con las que se han probado
 
-Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5) · nltk 3.10 (Parte 7) · tensorflow 2.22 y keras 3.16 (Parte 8)
+Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5) · nltk 3.10 (Parte 7) · tensorflow 2.22 y keras 3.16 (Parte 8) · xgboost 3.5 (Parte 10)
 
 ## Organización
 
@@ -125,6 +126,7 @@ cuadernos/
 └── parte-10-seleccion-modelos/
     ├── datos/
     ├── 48_seleccion_de_modelos.ipynb
+    ├── 49_xgboost.ipynb
     └── soluciones/
 ```
 
