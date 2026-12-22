@@ -75,6 +75,8 @@ Botón de Colab:
 
 Versiones de referencia: Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15.
 
+Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y `penalty=None` por `alpha=0`. Si un cuaderno necesita cambiar la regularización, que funcione con las dos versiones (ver las soluciones de la sección 14).
+
 ## Hecho hasta ahora
 
 - Parte 2 · Sección 4 — Regresión lineal simple
@@ -84,3 +86,4 @@ Versiones de referencia: Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 
 - Parte 2 · Sección 7 — SVR
 - Parte 2 · Sección 8 — Árbol de decisión
 - Parte 2 · Sección 9 — Bosque aleatorio (incluye la comparación final de los modelos de la Parte 2)
+- Parte 3 · Sección 14 — Regresión logística
