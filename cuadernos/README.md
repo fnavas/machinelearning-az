@@ -35,6 +35,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 5 · Reglas de asociación | 29 · Eclat | [29_eclat](parte-05-reglas-asociacion/29_eclat.ipynb) | [soluciones](parte-05-reglas-asociacion/soluciones/29_eclat_soluciones.ipynb) |
 | 6 · Aprendizaje por refuerzo | 32 · UCB | [32_ucb](parte-06-aprendizaje-refuerzo/32_ucb.ipynb) | [soluciones](parte-06-aprendizaje-refuerzo/soluciones/32_ucb_soluciones.ipynb) |
 | 6 · Aprendizaje por refuerzo | 33 · Muestreo de Thompson | [33_muestreo_thompson](parte-06-aprendizaje-refuerzo/33_muestreo_thompson.ipynb) | [soluciones](parte-06-aprendizaje-refuerzo/soluciones/33_muestreo_thompson_soluciones.ipynb) |
+| 7 · Procesamiento del lenguaje natural | 36 · Clasificación de reseñas | [36_procesamiento_lenguaje_natural](parte-07-nlp/36_procesamiento_lenguaje_natural.ipynb) | [soluciones](parte-07-nlp/soluciones/36_procesamiento_lenguaje_natural_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -57,7 +58,7 @@ También puedes abrirlos en VS Code con la extensión de Jupyter.
 
 ## Versiones con las que se han probado
 
-Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5)
+Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 (Parte 5) · nltk 3.10 (Parte 7)
 
 ## Organización
 
@@ -95,10 +96,14 @@ cuadernos/
 │   ├── 28_apriori.ipynb
 │   ├── 29_eclat.ipynb
 │   └── soluciones/
-└── parte-06-aprendizaje-refuerzo/
+├── parte-06-aprendizaje-refuerzo/
+│   ├── datos/
+│   ├── 32_ucb.ipynb
+│   ├── 33_muestreo_thompson.ipynb
+│   └── soluciones/
+└── parte-07-nlp/
     ├── datos/
-    ├── 32_ucb.ipynb
-    ├── 33_muestreo_thompson.ipynb
+    ├── 36_procesamiento_lenguaje_natural.ipynb
     └── soluciones/
 ```
 

@@ -6,4 +6,5 @@ matplotlib>=3.9
 seaborn>=0.13
 statsmodels>=0.14
 mlxtend>=0.23
+nltk>=3.8
 jupyterlab>=4.0
