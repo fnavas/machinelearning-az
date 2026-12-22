@@ -79,6 +79,7 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 
 ## Hecho hasta ahora
 
+- Parte 1 · Sección 2 — Preprocesado de datos (imputación, one-hot, escalado, ColumnTransformer)
 - Parte 2 · Sección 4 — Regresión lineal simple
 - Parte 2 · Sección 5 — Regresión lineal múltiple
 - Parte 2 · Secciones 4 y 5 — Cuadernos `*_mas_ejemplos` con ejemplos resueltos adicionales (sin ejercicios)

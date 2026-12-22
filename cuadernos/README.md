@@ -14,6 +14,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 
 | Parte | Sección | Cuaderno | Soluciones |
 |---|---|---|---|
+| 1 · Preprocesado de datos | 2 · Preprocesado de datos | [02_preprocesado_de_datos](parte-01-preprocesado/02_preprocesado_de_datos.ipynb) | [soluciones](parte-01-preprocesado/soluciones/02_preprocesado_de_datos_soluciones.ipynb) |
 | 2 · Regresión | 4 · Regresión lineal simple | [04_regresion_lineal_simple](parte-02-regresion/04_regresion_lineal_simple.ipynb) | [soluciones](parte-02-regresion/soluciones/04_regresion_lineal_simple_soluciones.ipynb) |
 | 2 · Regresión | 4 · Más ejemplos | [04_regresion_lineal_simple_mas_ejemplos](parte-02-regresion/04_regresion_lineal_simple_mas_ejemplos.ipynb) | — |
 | 2 · Regresión | 5 · Regresión lineal múltiple | [05_regresion_lineal_multiple](parte-02-regresion/05_regresion_lineal_multiple.ipynb) | [soluciones](parte-02-regresion/soluciones/05_regresion_lineal_multiple_soluciones.ipynb) |
@@ -72,6 +73,10 @@ Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 ·
 ```
 cuadernos/
 ├── requirements.txt
+├── parte-01-preprocesado/
+│   ├── datos/
+│   ├── 02_preprocesado_de_datos.ipynb
+│   └── soluciones/
 ├── parte-02-regresion/
 │   ├── datos/                  copia de los CSV del curso
 │   ├── 04_regresion_lineal_simple.ipynb
