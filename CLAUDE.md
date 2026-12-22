@@ -105,3 +105,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 9 · Sección 43 — PCA
 - Parte 9 · Sección 44 — LDA
 - Parte 9 · Sección 45 — Kernel PCA
+- Parte 10 · Sección 48 — Selección de modelos (validación cruzada, búsqueda en rejilla, validación anidada)

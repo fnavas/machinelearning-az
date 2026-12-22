@@ -41,6 +41,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 9 · Reducción de la dimensión | 43 · Análisis de componentes principales (PCA) | [43_pca](parte-09-reduccion-dimension/43_pca.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/43_pca_soluciones.ipynb) |
 | 9 · Reducción de la dimensión | 44 · Análisis discriminante lineal (LDA) | [44_lda](parte-09-reduccion-dimension/44_lda.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/44_lda_soluciones.ipynb) |
 | 9 · Reducción de la dimensión | 45 · Kernel PCA | [45_kernel_pca](parte-09-reduccion-dimension/45_kernel_pca.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/45_kernel_pca_soluciones.ipynb) |
+| 10 · Selección de modelos y boosting | 48 · Selección de modelos (validación cruzada y búsqueda en rejilla) | [48_seleccion_de_modelos](parte-10-seleccion-modelos/48_seleccion_de_modelos.ipynb) | [soluciones](parte-10-seleccion-modelos/soluciones/48_seleccion_de_modelos_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -115,11 +116,15 @@ cuadernos/
 │   ├── 39_redes_neuronales_artificiales.ipynb
 │   ├── 40_redes_neuronales_convolucionales.ipynb   (las imágenes se leen de la carpeta del curso)
 │   └── soluciones/
-└── parte-09-reduccion-dimension/
+├── parte-09-reduccion-dimension/
+│   ├── datos/
+│   ├── 43_pca.ipynb
+│   ├── 44_lda.ipynb
+│   ├── 45_kernel_pca.ipynb
+│   └── soluciones/
+└── parte-10-seleccion-modelos/
     ├── datos/
-    ├── 43_pca.ipynb
-    ├── 44_lda.ipynb
-    ├── 45_kernel_pca.ipynb
+    ├── 48_seleccion_de_modelos.ipynb
     └── soluciones/
 ```
 
