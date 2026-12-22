@@ -115,3 +115,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - «Explicado para torpes», confusiones típicas y autoevaluación en los 28 cuadernos principales
 - Guía (`guia/`): qué modelo uso, chuletas, glosario y laboratorio interactivo. Los controles de `ipywidgets` se guardan sin salida, porque GitHub no los muestra; las figuras fijas sí
 - Proyecto 1 (`proyectos/`) — Precio de pisos, con datos inventados y sucios
+- Proyecto 2 (`proyectos/`) — Bajas de un gimnasio: clasificación desequilibrada y umbral según costes, con datos inventados y sucios

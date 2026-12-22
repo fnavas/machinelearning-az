@@ -21,7 +21,8 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | Repasar un algoritmo en un minuto | [Chuletas](guia/chuletas.md) |
 | Recordar qué significaba una palabra | [Glosario](guia/glosario.md) |
 | Mover los mandos y ver qué pasa | [Laboratorio interactivo](guia/laboratorio_interactivo.ipynb) (en Colab o en tu ordenador) |
-| Practicar sin el vídeo delante | [Proyecto 1: ¿cuánto vale este piso?](proyectos/01_precio_pisos.ipynb) y su [solución](proyectos/soluciones/01_precio_pisos_solucion.ipynb) |
+| Practicar regresión sin el vídeo delante | [Proyecto 1: ¿cuánto vale este piso?](proyectos/01_precio_pisos.ipynb) y su [solución](proyectos/soluciones/01_precio_pisos_solucion.ipynb) |
+| Practicar clasificación | [Proyecto 2: ¿qué socio se va a dar de baja?](proyectos/02_bajas_gimnasio.ipynb) y su [solución](proyectos/soluciones/02_bajas_gimnasio_solucion.ipynb) |
 
 ## Contenido
 
@@ -96,6 +97,7 @@ cuadernos/
 ├── proyectos/                  problemas de principio a fin, con pistas
 │   ├── datos/                  datos inventados y el script que los genera
 │   ├── 01_precio_pisos.ipynb
+│   ├── 02_bajas_gimnasio.ipynb
 │   └── soluciones/
 ├── parte-01-preprocesado/
 │   ├── datos/
