@@ -37,6 +37,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 6 · Aprendizaje por refuerzo | 33 · Muestreo de Thompson | [33_muestreo_thompson](parte-06-aprendizaje-refuerzo/33_muestreo_thompson.ipynb) | [soluciones](parte-06-aprendizaje-refuerzo/soluciones/33_muestreo_thompson_soluciones.ipynb) |
 | 7 · Procesamiento del lenguaje natural | 36 · Clasificación de reseñas | [36_procesamiento_lenguaje_natural](parte-07-nlp/36_procesamiento_lenguaje_natural.ipynb) | [soluciones](parte-07-nlp/soluciones/36_procesamiento_lenguaje_natural_soluciones.ipynb) |
 | 8 · Deep learning | 39 · Redes neuronales artificiales | [39_redes_neuronales_artificiales](parte-08-deep-learning/39_redes_neuronales_artificiales.ipynb) | [soluciones](parte-08-deep-learning/soluciones/39_redes_neuronales_artificiales_soluciones.ipynb) |
+| 8 · Deep learning | 40 · Redes neuronales convolucionales | [40_redes_neuronales_convolucionales](parte-08-deep-learning/40_redes_neuronales_convolucionales.ipynb) | [soluciones](parte-08-deep-learning/soluciones/40_redes_neuronales_convolucionales_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -109,6 +110,7 @@ cuadernos/
 └── parte-08-deep-learning/
     ├── datos/
     ├── 39_redes_neuronales_artificiales.ipynb
+    ├── 40_redes_neuronales_convolucionales.ipynb   (las imágenes se leen de la carpeta del curso)
     └── soluciones/
 ```
 
