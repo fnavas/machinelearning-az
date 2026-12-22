@@ -104,3 +104,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 8 · Sección 40 — Redes neuronales convolucionales (las imágenes no se copian: se leen de la carpeta del curso o, en Colab, con `git sparse-checkout`)
 - Parte 9 · Sección 43 — PCA
 - Parte 9 · Sección 44 — LDA
+- Parte 9 · Sección 45 — Kernel PCA
