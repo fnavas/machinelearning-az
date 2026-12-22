@@ -102,3 +102,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 7 · Sección 36 — Procesamiento del lenguaje natural (usa `nltk`)
 - Parte 8 · Sección 39 — Redes neuronales artificiales (usa `tensorflow`/`keras`)
 - Parte 8 · Sección 40 — Redes neuronales convolucionales (las imágenes no se copian: se leen de la carpeta del curso o, en Colab, con `git sparse-checkout`)
+- Parte 9 · Sección 43 — PCA
