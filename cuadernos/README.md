@@ -39,6 +39,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 8 · Deep learning | 39 · Redes neuronales artificiales | [39_redes_neuronales_artificiales](parte-08-deep-learning/39_redes_neuronales_artificiales.ipynb) | [soluciones](parte-08-deep-learning/soluciones/39_redes_neuronales_artificiales_soluciones.ipynb) |
 | 8 · Deep learning | 40 · Redes neuronales convolucionales | [40_redes_neuronales_convolucionales](parte-08-deep-learning/40_redes_neuronales_convolucionales.ipynb) | [soluciones](parte-08-deep-learning/soluciones/40_redes_neuronales_convolucionales_soluciones.ipynb) |
 | 9 · Reducción de la dimensión | 43 · Análisis de componentes principales (PCA) | [43_pca](parte-09-reduccion-dimension/43_pca.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/43_pca_soluciones.ipynb) |
+| 9 · Reducción de la dimensión | 44 · Análisis discriminante lineal (LDA) | [44_lda](parte-09-reduccion-dimension/44_lda.ipynb) | [soluciones](parte-09-reduccion-dimension/soluciones/44_lda_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -116,6 +117,7 @@ cuadernos/
 └── parte-09-reduccion-dimension/
     ├── datos/
     ├── 43_pca.ipynb
+    ├── 44_lda.ipynb
     └── soluciones/
 ```
 
