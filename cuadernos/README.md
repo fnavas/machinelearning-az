@@ -29,6 +29,7 @@ La regla para seguir el curso: mira el vídeo para entender la idea y usa el cua
 | 3 · Clasificación | 18 · Naive Bayes | [18_naive_bayes](parte-03-clasificacion/18_naive_bayes.ipynb) | [soluciones](parte-03-clasificacion/soluciones/18_naive_bayes_soluciones.ipynb) |
 | 3 · Clasificación | 19 · Árbol de clasificación | [19_arbol_de_clasificacion](parte-03-clasificacion/19_arbol_de_clasificacion.ipynb) | [soluciones](parte-03-clasificacion/soluciones/19_arbol_de_clasificacion_soluciones.ipynb) |
 | 3 · Clasificación | 20 · Bosque aleatorio (y comparación final de la Parte 3) | [20_bosque_aleatorio_clasificacion](parte-03-clasificacion/20_bosque_aleatorio_clasificacion.ipynb) | [soluciones](parte-03-clasificacion/soluciones/20_bosque_aleatorio_clasificacion_soluciones.ipynb) |
+| 4 · Clustering | 24 · K-Means | [24_k_means](parte-04-clustering/24_k_means.ipynb) | [soluciones](parte-04-clustering/soluciones/24_k_means_soluciones.ipynb) |
 
 ## Cómo ejecutarlos
 
@@ -69,15 +70,19 @@ cuadernos/
 │   ├── 08_arbol_de_decision.ipynb
 │   ├── 09_bosque_aleatorio.ipynb
 │   └── soluciones/
-└── parte-03-clasificacion/
+├── parte-03-clasificacion/
+│   ├── datos/
+│   ├── 14_regresion_logistica.ipynb
+│   ├── 15_k_vecinos.ipynb
+│   ├── 16_svm.ipynb
+│   ├── 17_kernel_svm.ipynb
+│   ├── 18_naive_bayes.ipynb
+│   ├── 19_arbol_de_clasificacion.ipynb
+│   ├── 20_bosque_aleatorio_clasificacion.ipynb
+│   └── soluciones/
+└── parte-04-clustering/
     ├── datos/
-    ├── 14_regresion_logistica.ipynb
-    ├── 15_k_vecinos.ipynb
-    ├── 16_svm.ipynb
-    ├── 17_kernel_svm.ipynb
-    ├── 18_naive_bayes.ipynb
-    ├── 19_arbol_de_clasificacion.ipynb
-    ├── 20_bosque_aleatorio_clasificacion.ipynb
+    ├── 24_k_means.ipynb
     └── soluciones/
 ```
 
