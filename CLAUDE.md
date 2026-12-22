@@ -73,7 +73,7 @@ Botón de Colab:
 4. Actualizar la tabla de `cuadernos/README.md` y, si hace falta, `requirements.txt`.
 5. Commit en español explicando qué se añade, y push a `cuadernos-modernos`.
 
-Versiones de referencia: Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 · nltk 3.10.
+Versiones de referencia: Python 3.13 · numpy 2.5 · pandas 3.0 · scikit-learn 1.9 · matplotlib 3.11 · seaborn 0.13 · statsmodels 0.15 · mlxtend 0.25 · nltk 3.10 · tensorflow 2.22 · keras 3.16.
 
 Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y `penalty=None` por `alpha=0`. Si un cuaderno necesita cambiar la regularización, que funcione con las dos versiones (ver las soluciones de la sección 14). También `SVC(probability=True)` está obsoleto desde la 1.9: usar `CalibratedClassifierCV(SVC(), ensemble=False)` o `decision_function`.
 
@@ -100,3 +100,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 6 · Sección 32 — UCB
 - Parte 6 · Sección 33 — Muestreo de Thompson
 - Parte 7 · Sección 36 — Procesamiento del lenguaje natural (usa `nltk`)
+- Parte 8 · Sección 39 — Redes neuronales artificiales (usa `tensorflow`/`keras`)

@@ -8,3 +8,4 @@ statsmodels>=0.14
 mlxtend>=0.23
 nltk>=3.8
 jupyterlab>=4.0
+tensorflow>=2.16
