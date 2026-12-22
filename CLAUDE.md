@@ -97,3 +97,4 @@ Ojo: en scikit-learn 1.10 `LogisticRegression` cambió `C` por `alpha` (= 1/C) y
 - Parte 4 · Sección 25 — Clustering jerárquico
 - Parte 5 · Sección 28 — Apriori (usa `mlxtend`)
 - Parte 5 · Sección 29 — Eclat
+- Parte 6 · Sección 32 — UCB
